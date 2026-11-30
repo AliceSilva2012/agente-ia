@@ -104,11 +104,11 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 > - A ordem de iniciação dos servidores importa, inicie primeiro o servidor Back-end e depois o servidor Front-end. 
 > - O funcionamento depende do suporte do navegador
 às APIs de reconhecimento e síntese de voz.
-
-   - Chrome: suporte recomendado.
-   - Edge: suporte recomendado.
-   - Safari: suporte variável.
-   - Firefox: reconhecimento de voz com suporte limitado.
+>
+>   - Chrome: suporte recomendado.
+>   - Edge: suporte recomendado.
+>   - Safari: suporte variável.
+>   - Firefox: reconhecimento de voz com suporte limitado.
 
 O comportamento pode variar conforme o sistema
 operacional e as vozes instaladas.
