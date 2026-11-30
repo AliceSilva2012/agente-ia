@@ -34,7 +34,7 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 - **Motor Principal via Groq API:** Processamento rápido utilizando o modelo `openai/gpt-oss-120b` com `max_tokens` calibrado para respostas completas sem cortes.
 - **Fallback Automático (Contingência):** Caso a API principal falhe ou atinja o limite de uso, o servidor redireciona a requisição automaticamente para o **OpenRouter**.
 - **Data e Hora Sincronizadas:** Injeção dinâmica do relógio e calendário do sistema no prompt a cada requisição.
-- **Síntese de Voz Masculina (TTS):** Carregamento assíncrono das vozes do sistema operacional com filtro prioritário para vozes masculinas e ajuste de tom grave como alternativa.
+- **Síntese de Voz Masculina (TTS):** Seleção prioritária de vozes com características masculinas, baseada nos nomes e nas opções disponibilizadas pelo navegador, com ajuste de pitch como alternativa.
 
 ---
 
