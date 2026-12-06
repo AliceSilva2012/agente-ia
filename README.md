@@ -71,6 +71,7 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
    ```
 
 3. **Instale as dependências do Node.js:**
+   (Que vai gerar uma pasta `node_modules`) 
    ```bash
    npm install
    ```
