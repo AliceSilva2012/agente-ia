@@ -113,6 +113,7 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 >
 > - O comportamento pode variar conforme o sistema
 operacional e as vozes instaladas.
+> - O arquivo `.env` precisa ser escrito EXATAMENTE assim! (caso contrário cai direto no fallback e se caso você não tiver a key da OpenRouther não vai funcionar) . 
 
 ---
 
