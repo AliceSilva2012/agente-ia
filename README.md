@@ -21,7 +21,7 @@
 
 ## 💻 Sobre o Projeto
 
-O **J.A.R.V.I.S.** é um aplicação full-stack executada localmente que conecta uma interface futurista (o Reator Arc) a um servidor intermediário em Node.js e Express.
+O **J.A.R.V.I.S.** é uma aplicação full-stack executada localmente que conecta uma interface futurista (o Reator Arc) a um servidor intermediário em Node.js e Express.
 
 A aplicação captura os comandos de voz do usuário pelo microfone em tempo real via **Web Speech Recognition API**, injeta dinamicamente o contexto de data e hora local no *system prompt* do back-end, consulta o modelo de linguagem principal na **Groq** (acionando o **OpenRouter** automaticamente em caso de falha) e devolve a resposta em áudio utilizando a **SpeechSynthesis API** com prioridade para vozes masculinas do sistema.
 
@@ -113,7 +113,7 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 >
 > - O comportamento pode variar conforme o sistema
 operacional e as vozes instaladas.
-> - O arquivo `.env` precisa ser escrito EXATAMENTE assim! (caso contrário cai direto no fallback e se caso você não tiver a API key da OpenRouther não vai funcionar) . 
+> - O arquivo `.env` precisa ser escrito EXATAMENTE assim! (caso contrário cai direto no fallback e se caso você não tiver a API key da OpenRouter não vai funcionar) . 
 
 ---
 
@@ -141,7 +141,7 @@ agente-ia/
 │       └── node.js.yml      # Pipeline de CI/CD no GitHub Actions
 ├── img/
 │   └── reactor.png          # Imagem base do Reator Arc
-├── .env                     # Chaves de API locais (Groq e OpenRouter)
+├── .env.example                     # Chaves de API locais (Groq e OpenRouter)
 ├── .gitignore               # Arquivos ignorados pelo Git (node_modules, .env)
 ├── index.html               # Interface principal e integração com Web Speech API
 ├── package.json             # Dependências e scripts (start e test)
