@@ -141,7 +141,7 @@ agente-ia/
 │       └── node.js.yml      # Pipeline de CI/CD no GitHub Actions
 ├── img/
 │   └── reactor.png          # Imagem base do Reator Arc
-├── .env.example                     # Chaves de API locais (Groq e OpenRouter)
+├── .env.example             # Chaves de API locais (Groq e OpenRouter)
 ├── .gitignore               # Arquivos ignorados pelo Git (node_modules, .env)
 ├── index.html               # Interface principal e integração com Web Speech API
 ├── package.json             # Dependências e scripts (start e test)
