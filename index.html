@@ -9,7 +9,7 @@
 <body>
 
   <button id="core-btn" aria-label="Ligar Reator Arc">
-    <img src="../img/reactor.png" alt="Reator Arc" class="reator-img" />
+    <img src="img/reactor.png" alt="Reator Arc" class="reator-img" />
   </button>
   <div id="display-text">
     Clique no botão para falar com o J.A.R.V.I.S.
@@ -109,7 +109,7 @@
         displayText.innerText = `Você: "${transcricao}" — Processando...`;
 
         try {
-          const respostaServidor = await fetch('http://localhost:3000/api/chat', {
+          const respostaServidor = await fetch('/api/chat', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ message: transcricao })
