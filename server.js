@@ -143,7 +143,11 @@ app.post('/api/chat', async (req, res) => {
   });
 });
 
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`🤖 J.A.R.V.I.S. online e ouvindo na porta ${PORT}`);
-});
+if (!process.env.VERCEL) {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`🤖 J.A.R.V.I.S. online e ouvindo na porta ${PORT}`);
+  });
+}
+
+export default app;
