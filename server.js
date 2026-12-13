@@ -1,14 +1,30 @@
-process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0'; 
+process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 
-import express from 'express'; //WWWWOOOOOOOWW comando express que faz o servidor funcionar!
-import cors from 'cors'; // Esse é o comando cors que permite que o servidor aceite requisições de diferentes origens
-import dotenv from 'dotenv'; // Esse é o comando dotenv que permite que o servidor leia variáveis de ambiente de um arquivo .env (que é oarquivo da chave groq e openrouter, a ia principal e a reserva)
+import express from 'express';
+import cors from 'cors';
+import dotenv from 'dotenv';
+import path from 'path';
+import fs from 'fs';
+import { fileURLToPath } from 'url';
 
-dotenv.config(); //configuracoes do dotenv pra ler o arquivo .env
+dotenv.config();
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const app = express();
 app.use(cors());
 app.use(express.json());
+
+const pastaPublic = fs.existsSync(path.join(__dirname, 'public', 'index.html'))
+  ? path.join(__dirname, 'public')
+  : __dirname;
+
+app.use(express.static(pastaPublic));
+
+app.get('/', (req, res) => {
+  res.sendFile(path.join(pastaPublic, 'index.html'));
+});
 
 function gerarSystemPrompt() {
   const agora = new Date();
@@ -83,7 +99,6 @@ app.post('/api/chat', async (req, res) => {
 
   const systemPrompt = gerarSystemPrompt();
 
-  //Aqui tem as ia's disponiveis, se a primeira falhar, ele tenta a segunda (reserva)
   const provedores = [
     {
       nome: 'Groq (Principal)',
