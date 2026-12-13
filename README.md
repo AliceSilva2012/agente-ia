@@ -53,7 +53,7 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 
 ## 🌎 Teste meu projeto no seu navegador!
 
-- **🔗 J.A.R.V.I.S.:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!]((https://jarvis-agent-vert.vercel.app))
+- **🔗 J.A.R.V.I.S.:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://jarvis-agent-vert.vercel.app)
 
 ---
 
