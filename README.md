@@ -51,6 +51,15 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 J.A.R.V.I.S.:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://jarvis-bkly.onrender.com)
+
+> ⚠️ *Nota: Por estar hospedado no plano gratuito do Render, o servidor entra em suspensão após 15 minutos sem acessos. No primeiro carregamento após esse tempo, aguarde cerca de 50 segundos para a instância iniciar.*
+
+---
+
+
 ## 🚀 Como Executar o Projeto Localmente
 
 ### Pré-requisitos
