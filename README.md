@@ -50,7 +50,7 @@ Ao abrir a aplicação, o **Reator Arc** inicia em azul com efeito *glow*, aguar
 Durante a fala do usuário, o CSS aplica transição dinâmica de cor (`filter: hue-rotate()`) alterando o reator para vermelho enquanto transcreve o comando de voz em português (`pt-BR`) na legenda inferior.
 
 <img width="607" height="366" alt="image" src="https://github.com/user-attachments/assets/97148140-216b-4d45-9a17-f1ba6f6b5d5a" />
-*"J.A.R.V.I.S. quando foi lançado o primeiro filme do Homem de ferro do UCM (Universo Cinematográfico da Marvel)?"*
+<br></br>"J.A.R.V.I.S. quando foi lançado o primeiro filme do Homem de ferro do UCM (Universo Cinematográfico da Marvel)?"
 
 ### 3. Resposta Inteligente & Síntese de Voz (TTS)
 O back-end injeta a data e hora atuais no *system prompt*, consulta a **Groq API** (com *fallback* automático para o **OpenRouter**) e reproduz a resposta em áudio usando a **SpeechSynthesis API** com voz masculina.
