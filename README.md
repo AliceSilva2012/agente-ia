@@ -39,6 +39,25 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 
 ---
 
+## 📸 Demonstração das Funcionalidades
+
+### 1. Interface Reator Arc & Modo Standby
+Ao abrir a aplicação, o **Reator Arc** inicia em azul com efeito *glow*, aguardando o clique do usuário para ativar o microfone via **Web Speech API** (`SpeechRecognition`).
+
+<img width="793" height="396" alt="image" src="https://github.com/user-attachments/assets/5da5c9d9-557e-45ed-801c-9156e782d338" />
+
+### 2. Captura de Voz em Tempo Real (Modo Escuta)
+Durante a fala do usuário, o CSS aplica transição dinâmica de cor (`filter: hue-rotate()`) alterando o reator para vermelho enquanto transcreve o comando de voz em português (`pt-BR`) na legenda inferior.
+
+<img width="607" height="366" alt="image" src="https://github.com/user-attachments/assets/97148140-216b-4d45-9a17-f1ba6f6b5d5a" />
+
+### 3. Resposta Inteligente & Síntese de Voz (TTS)
+O back-end injeta a data e hora atuais no *system prompt*, consulta a **Groq API** (com *fallback* automático para o **OpenRouter**) e reproduz a resposta em áudio usando a **SpeechSynthesis API** com voz masculina.
+
+<img width="744" height="359" alt="image" src="https://github.com/user-attachments/assets/a6e3909a-ea2d-4979-a86b-4b11185ca275" />
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
 - **HTML5:** Estruturação da interface, botão interativo do Reator Arc e legenda de transcrição/resposta.
