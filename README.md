@@ -44,18 +44,18 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 ### 1. Interface Reator Arc & Modo Standby
 Ao abrir a aplicação, o **Reator Arc** inicia em azul com efeito *glow*, aguardando o clique do usuário para ativar o microfone via **Web Speech API** (`SpeechRecognition`).
 
-<img width="793" height="396" alt="image" src="https://github.com/user-attachments/assets/5da5c9d9-557e-45ed-801c-9156e782d338" />
+<img width="1440" height="437" alt="image" src="https://github.com/user-attachments/assets/af37f182-9226-4a37-aa91-91ffe31d668c" />
 
 ### 2. Captura de Voz em Tempo Real (Modo Escuta)
 Durante a fala do usuário, o CSS aplica transição dinâmica de cor (`filter: hue-rotate()`) alterando o reator para vermelho enquanto transcreve o comando de voz em português (`pt-BR`) na legenda inferior.
 
-<img width="607" height="366" alt="image" src="https://github.com/user-attachments/assets/97148140-216b-4d45-9a17-f1ba6f6b5d5a" />
+<img width="1431" height="454" alt="image" src="https://github.com/user-attachments/assets/44719ef1-6e9a-4370-8a02-10cafb355147" />
 <br></br>"J.A.R.V.I.S. quando foi lançado o primeiro filme do Homem de ferro do UCM (Universo Cinematográfico da Marvel)?"
 
 ### 3. Resposta Inteligente & Síntese de Voz (TTS)
 O back-end injeta a data e hora atuais no *system prompt*, consulta a **Groq API** (com *fallback* automático para o **OpenRouter**) e reproduz a resposta em áudio usando a **SpeechSynthesis API** com voz masculina.
 
-<img width="744" height="359" alt="image" src="https://github.com/user-attachments/assets/a6e3909a-ea2d-4979-a86b-4b11185ca275" />
+<img width="1434" height="404" alt="image" src="https://github.com/user-attachments/assets/5b420667-edf5-46c4-b496-23b502473074" />
 
 ---
 
