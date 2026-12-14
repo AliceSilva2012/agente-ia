@@ -11,6 +11,7 @@
 ![OpenRouter API](https://img.shields.io/badge/OpenRouter_API-6566F1?style=for-the-badge&logo=openai&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20Pro-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 > Um assistente virtual interativo inspirado na IA do Homem de Ferro, combinando uma interface visual com **Reator Arc dinâmico**, inferência ultrarrápida via **Groq API** (`openai/gpt-oss-120b`), **fallback automático para OpenRouter API** e APIs nativas do navegador para reconhecimento e síntese de voz em tempo real.
 
@@ -21,7 +22,7 @@
 
 ## 💻 Sobre o Projeto
 
-O **J.A.R.V.I.S.** é uma aplicação full-stack executada localmente que conecta uma interface futurista (o Reator Arc) a um servidor intermediário em Node.js e Express.
+O **J.A.R.V.I.S.** é uma aplicação full-stack que conecta uma interface futurista (o Reator Arc) a um servidor intermediário em Node.js e Express.
 
 A aplicação captura os comandos de voz do usuário pelo microfone em tempo real via **Web Speech Recognition API**, injeta dinamicamente o contexto de data e hora local no *system prompt* do back-end, consulta o modelo de linguagem principal na **Groq** (acionando o **OpenRouter** automaticamente em caso de falha) e devolve a resposta em áudio utilizando a **SpeechSynthesis API** com prioridade para vozes masculinas do sistema.
 
@@ -128,7 +129,7 @@ operacional e as vozes instaladas.
 
 ```mermaid
 flowchart LR
-    A[🎙️ Voz do Usuário] -->|Web Speech API| B[💻 Front-end]
+    A[🎙️ Voz do Usuário] -->|Web Speech API| B[💻 Front-end / Vercel]
     B -->|POST /api/chat| C[⚙️ Servidor Express]
     C -->|Injeta Data/Hora| D{Groq API}
     D -->|Sucesso| E[Resposta LLM]
@@ -136,6 +137,12 @@ flowchart LR
     F --> E
     E -->|SpeechSynthesis| G[🔊 Áudio J.A.R.V.I.S.]
 ```
+
+---
+
+## 🤝 Desenvolvimento & Mentoria com IA
+
+Este projeto foi desenvolvido com o auxílio do **Google Gemini Pro**, atuando como tutor técnico e *pair programmer* durante a integração das APIs de voz (`Web Speech API`), configuração do servidor Express com fallback entre Groq e OpenRouter, ajustes de CSS do Reator Arc e deploy na Vercel.
 
 ---
 
@@ -155,5 +162,6 @@ agente-ia/
 ├── package-lock.json        # Versões exatas das dependências
 ├── README.md                # Documentação do projeto
 ├── server.js                # Servidor Node.js/Express e rotas da IA
-└── style.css                # Estilização, efeitos glow e filtros do Reator Arc
+├── style.css                # Estilização, efeitos glow e filtros do Reator Arc
+└── vercel.json              # Configuração de rotas e deploy serverless na Vercel
 ```
