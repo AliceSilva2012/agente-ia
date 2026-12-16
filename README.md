@@ -129,7 +129,6 @@ O back-end injeta a data e hora atuais no *system prompt*, consulta a **Groq API
 > [!WARNING]
 >  **‼️ Detalhes importantes sobre o projeto:**
 > - O reconhecimento de voz depende do suporte do navegador à **Web Speech API**.
-> - É necessário conceder permissão de acesso ao microfone.
 > - A ordem de iniciação dos servidores importa: Inicie primeiro o servidor Back-end e depois o servidor Front-end. 
 > - A disponibilidade de vozes varia conforme o sistema operacional e o navegador (Chrome, Edge, Safari, Firefox, etc.):
 >
