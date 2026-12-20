@@ -187,5 +187,5 @@ agente-ia/
 ---
 
 <div align="center">
-  <p>Gostou? Deixa uma estrelano repositório! ⭐️</p>
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
 </div>
