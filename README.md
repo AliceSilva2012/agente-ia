@@ -183,3 +183,9 @@ agente-ia/
 ├── style.css                # Estilização, efeitos glow e filtros do Reator Arc
 └── vercel.json              # Configuração de rotas e deploy serverless na Vercel
 ```
+
+---
+
+<div align="center">
+  <p>Gostou? Deixa uma estrelano repositório! ⭐️</p>
+</div>
