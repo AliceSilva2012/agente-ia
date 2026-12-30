@@ -28,6 +28,15 @@ A aplicação captura os comandos de voz do usuário pelo microfone em tempo rea
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 J.A.R.V.I.S.:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://jarvis-agent-vert.vercel.app)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ⚙️ Funcionalidades
 
 - **Interface Reator Arc Dinâmica:** Botão central com imagem do Reator Arc recortada em CSS (`clip-path`) e transição suave para vermelho (`filter: hue-rotate`) durante a captura de áudio.
@@ -70,12 +79,6 @@ O back-end injeta a data e hora atuais no *system prompt*, consulta a **Groq API
   - **Dotenv:** Gerenciamento seguro das chaves de API via variáveis de ambiente.
   - **Groq API & OpenRouter API:** Arquitetura resiliente de LLMs com failover automático.
 - **GitHub Actions:** Pipeline de integração contínua (`node.js.yml`) para validação automática do servidor.
-
----
-
-## 🌎 Teste meu projeto no seu navegador!
-
-- **🔗 J.A.R.V.I.S.:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://jarvis-agent-vert.vercel.app)
 
 ---
 
